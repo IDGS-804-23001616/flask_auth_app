@@ -1,0 +1,37 @@
+2026-03-19 18:32:30,214 | INFO | project | Inicio de la aplicación
+2026-03-19 18:32:37,597 | INFO | project | Inicio de la aplicación
+2026-03-19 18:32:39,989 | INFO | project | Inicio de la aplicación
+2026-03-19 18:34:50,575 | INFO | project | Inicio de la aplicación
+2026-03-19 18:35:03,824 | INFO | project | Inicio de la aplicación
+2026-03-19 18:35:04,084 | INFO | project | Inicio de la aplicación
+2026-03-19 18:35:43,779 | INFO | project | Login exitoso: user_id=2 email=admin@example.com
+2026-03-19 18:36:09,144 | ERROR | project | Error no controlado: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+Traceback (most recent call last):
+  File "/home/pauloxd/flask_auth_app/venv/lib/python3.14/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/pauloxd/flask_auth_app/venv/lib/python3.14/site-packages/flask/app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/pauloxd/flask_auth_app/venv/lib/python3.14/site-packages/flask/app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pauloxd/flask_auth_app/venv/lib/python3.14/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "/home/pauloxd/flask_auth_app/venv/lib/python3.14/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-19 18:37:01,642 | INFO | project | Inicio de la aplicación
+2026-03-19 18:37:35,063 | INFO | project | Inicio de la aplicación
+2026-03-19 18:37:49,229 | INFO | project | Inicio de la aplicación
+2026-03-19 18:37:49,488 | INFO | project | Inicio de la aplicación
+2026-03-19 18:38:13,771 | INFO | project | Login exitoso: user_id=2 email=admin@example.com
+2026-03-19 18:38:22,264 | WARNING | project | Ruta no encontrada: codigo=404 detalle=The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-19 18:39:49,359 | INFO | project | Cierre de sesión de usuario autenticado
+2026-03-19 18:40:16,378 | INFO | project | Nuevo usuario registrado: user_id=3 email=admin@test.com
+2026-03-19 18:40:38,995 | INFO | project | Login exitoso: user_id=3 email=admin@test.com
+2026-03-19 18:40:39,000 | ERROR | project | Error HTTP: codigo=403 detalle=You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.
+2026-03-19 18:43:24,074 | INFO | project | Login exitoso: user_id=2 email=admin@example.com
+2026-03-19 18:43:35,675 | WARNING | project | Ruta no encontrada: codigo=404 detalle=The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-19 18:46:45,893 | INFO | project | Cierre de sesión de usuario autenticado
+2026-03-19 18:46:53,022 | INFO | project | Login exitoso: user_id=1 email=juan@example.com
+2026-03-19 18:46:53,027 | ERROR | project | Error HTTP: codigo=403 detalle=You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.
